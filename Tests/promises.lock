@@ -3530,8 +3530,10 @@
 #1682  Packages/CraCore/Tests/CraCoreTests/MobileSideRailTests.swift::theClosedDuoUprightHasARailOnTheColumnSide  f0905e847db3
 #1682  Packages/CraCore/Tests/CraCoreTests/MobileSideRailTests.swift::theOpenDuoHasARailOnTheColumnSide  6e208be49b6b
 #1682  Packages/CraCore/Tests/CraCoreTests/MobileSideRailTests.swift::thePageHasTheRestOfTheWindow  6dffa82ebda3
-#1682  iOS/CraUITests/SideRailTests.swift::testScrollingKeepsTheRail  5e60038e27ce
-#1682  iOS/CraUITests/SideRailTests.swift::testTheControlsStandInARailBesideTheColumn  836de4f718d2
+#1682  Packages/CraCore/Tests/CraCoreTests/MobileSideRailTests.swift::theRailStandsOnThePagesColour  ac636d6283c4
+#1682  Packages/CraCore/Tests/CraCoreTests/MobileSideRailTests.swift::theStatusTextTakesTheRailsInk  989cf1e709b8
+#1682  iOS/CraUITests/SideRailTests.swift::testScrollingKeepsTheRail  87bcc78f6a47
+#1682  iOS/CraUITests/SideRailTests.swift::testTheControlsStandInARailBesideTheColumn  88695089eb3e
 #1688  Packages/CraCore/Tests/CraCoreTests/WindowShadowTests.swift::aMaximizedWindowOnMacOS27HasNoBandUnderIt  90f4be195609
 #1689  Packages/CraCore/Tests/CraCoreTests/SidebarBackdropTests.swift::theBaseCoversOnlyTheReveal  6d50e33c5ccd
 #1689  Tests/FloatingSidebarTests.swift::groundBaseLeavesOnceOut  96c0d8a3a677
